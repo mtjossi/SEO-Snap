@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO-Snap</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-brand">
+      <span class="header-logo">SEO</span>
+      <span class="header-title">Snap</span>
+    </div>
+    <div class="header-score" id="header-score">
+      <span class="score-value">—</span>
+      <small>/100</small>
+    </div>
+  </header>
+
+  <main class="main">
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Analyzing page…</p>
+    </div>
+
+    <div id="error" class="error hidden">
+      <p id="error-message"></p>
+      <button id="retry-btn" class="btn btn-primary">Try Again</button>
+    </div>
+
+    <section id="top-issues" class="section hidden">
+      <h2 class="section-title">Top Issues to Fix</h2>
+      <div id="top-issues-list"></div>
+    </section>
+
+    <section id="categories" class="section hidden">
+      <h2 class="section-title">Category Breakdown</h2>
+      <div id="categories-list"></div>
+    </section>
+
+    <section id="settings" class="section settings">
+      <button id="settings-toggle" class="settings-toggle">
+        <span class="settings-icon">&#9881;</span>
+        <span>Settings</span>
+        <span class="toggle-arrow">&#9660;</span>
+      </button>
+      <div id="settings-body" class="settings-body hidden">
+        <label class="settings-label" for="psi-key">PageSpeed Insights API Key</label>
+        <input type="text" id="psi-key" class="input" placeholder="Optional — get one free at developers.google.com/speed">
+        <p class="settings-hint">Without a key, limited to ~100 anonymous requests per minute.</p>
+        <button id="save-key" class="btn btn-secondary">Save</button>
+        <span id="save-status" class="save-status"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <button id="copy-report" class="btn btn-primary" disabled>Copy Report</button>
+  </footer>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

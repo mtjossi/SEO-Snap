@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "SEO-Snap",
+  "version": "0.1.0",
+  "description": "Instant on-page SEO analysis in your side panel. Fix-first prioritization, no paywall, no signup.",
+  "permissions": ["tabs", "scripting", "sidePanel", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {},
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  }
+}
